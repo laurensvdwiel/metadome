@@ -278,6 +278,7 @@ def position_lookup(genome_build, chromosome, position):
             position=r["protein_position"]
         )
         item = dict(r)
+        item["refseq_transcript"] = "" #@todo remove this line when RefSeq is fixed to match MANE
         item["metadome_link"] = metadome_link
         item["metadome_label"] = "Analyse"
         results.append(item)

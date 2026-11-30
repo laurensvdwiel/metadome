@@ -34,12 +34,13 @@ def get_transcript_ids_for_gene(genome_build, gene_name):
         transcript_entry = {}
         transcript_entry['aa_length'] = t['sequence_length']
         transcript_entry['gencode_id'] = t['gencode_transcription_id']
-        if t['refseq_transcript_id'] is None:
-            transcript_entry['refseq_nm_numbers'] = ""
-        else:
-            transcript_entry['refseq_nm_numbers'] = ", ".join(
-                nm_number for nm_number in t['refseq_transcript_id'].split(',')
-            )
+        transcript_entry['refseq_nm_numbers'] = ""  #@todo remove this line when RefSeq is fixed to match MANE
+        # if t['refseq_transcript_id'] is None: @todo un-comment this if/else clause when RefSeq is fixed to match MANE
+        #     transcript_entry['refseq_nm_numbers'] = ""
+        # else:
+        #     transcript_entry['refseq_nm_numbers'] = ", ".join(
+        #         nm_number for nm_number in t['refseq_transcript_id'].split(',')
+        #     )
         transcript_entry['mane_transcript_type'] = t['mane_transcript_type'] if t['mane_transcript_type'] is not None else ""
         transcript_entry['has_protein_data'] = t['protein_id'] is not None
         transcript_results.append(transcript_entry)
@@ -141,6 +142,7 @@ def get_visualization_status_for_transcript(genome_build, transcript_id):
 def get_visualization_result_for_transcript(genome_build, transcript_id):
     try:
         result = retrieve_visualization(transcript_id, genome_build)
+        result.pop('refseq_ids', None)  #@todo remove this line when RefSEq identifiers are fixed to match MANE
         return jsonify(result)
     except FileNotFoundError:
         return jsonify({'error': "file not found"}), 404
