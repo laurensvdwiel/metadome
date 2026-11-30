@@ -188,7 +188,21 @@ against itself and against the 2022 release. Both have their own READMEs.
 
 ## Citing MetaDome
 
-Please cite the MetaDome manuscript :
+Please cite the latest MetaDome manuscript :
+
+```
+MetaDome 2027: a comprehensively updated resource for aggregating
+ missense variant evidence across homologous human protein domains.
+Laurens Wiel, Federico Ferraro, Jay Yu, Jimmy Zhen, Daniel Nachun,
+ Rodrigo Mendez, Chloe M. Reuter, Jason L. Cui, Devon E. Bonner,
+ Jennefer N. Carter, Shruti Marwaha, Maartje van de Vorst, Sara Emami,
+ Elijah Kravets, Matthew B. Neu, Tjakko J. van Ham, Tjitske Kleefstra,
+ Euan A. Ashley, Jonathan A. Bernstein, Stephen B. Montgomery,
+ Christian Gilissen and Matthew T. Wheeler.
+Nucleic Acids Research. (2026) gkag1102, 10.1093/nar/gkag1102
+```
+
+The original MetaDome manuscript:
 
 ```
 MetaDome: Pathogenicity analysis of genetic variants

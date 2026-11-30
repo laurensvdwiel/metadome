@@ -58,7 +58,8 @@ const STATIC_EXTERNAL_LINKS = {
         humu2019: "https://doi.org/10.1002/humu.23798",
         humu2019Cover: "https://doi.org/10.1002/humu.23892",
         ajhg2023: "https://doi.org/10.1016/j.ajhg.2022.12.001",
-        nature2020: "https://doi.org/10.1038/s41586-020-2832-5"
+        nature2020: "https://doi.org/10.1038/s41586-020-2832-5",
+        nar2026: "https://doi.org/10.1093/nar/gkag1102"
     },
     "External.resources": {
         gnomad: "http://gnomad.broadinstitute.org/",
